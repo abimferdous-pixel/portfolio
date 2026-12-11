@@ -23,6 +23,8 @@ PORTFOLIO_DATA = {
     ),
     "skills": [
         "Solidworks CSWA",
+        "AutoCAD",
+        "Inventor",
         "Python",
         "Arduino Library",
     ],
