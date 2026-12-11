@@ -46,7 +46,7 @@ PORTFOLIO_DATA = {
             "video": "/static/images/Edugotchi_UCLA/DEMO_web.mp4",
         },
         {
-            "title": "3DOF Robotic Arm",
+            "title": "3DOF Robotic Arm (ASSEMBLY)",
             "slug": "project-b",
             "wip": True,
             "description": "A 3-degree-of-freedom robotic arm designed in SolidWorks and driven by NEMA 17 stepper motors through custom 3D-printed gear reductions. It's currently operated manually via a web interface, with autonomous pick-and-place operation planned as a future phase. This project is a work in progress: CAD, printed parts, and electronics are underway, and I'm actively working through gearing, wiring, and control software.",
