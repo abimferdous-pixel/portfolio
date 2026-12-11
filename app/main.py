@@ -66,7 +66,7 @@ PORTFOLIO_DATA = {
                 "/static/images/RoboticArm/20260820_014932.jpg",
             ],
         },
-        {"title": "Project C", "slug": "project-c"},
+        {"title": "AutoCAD Projects", "slug": "project-c"},
     ],
     "social": {
         "github": "https://github.com/abimferdous-pixel",
