@@ -124,6 +124,7 @@
       </section>
 
       <!-- Video -->
+      {% if project.video or project.show_video_section | default(true) %}
       <section id="proj-video">
         <p class="text-accent font-semibold tracking-widest uppercase text-xs mb-4">Video</p>
         {% if project.video %}
@@ -140,6 +141,7 @@
         </div>
         {% endif %}
       </section>
+      {% endif %}
 
     </main>
 

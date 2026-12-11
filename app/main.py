@@ -84,6 +84,7 @@ PORTFOLIO_DATA = {
                 "/static/images/AutoCAD/AutoCAD-Drawing-4.png",
             ],
             "image_fit": "contain",
+            "show_video_section": False,
         },
     ],
     "social": {
