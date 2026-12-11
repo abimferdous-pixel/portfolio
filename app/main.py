@@ -66,7 +66,25 @@ PORTFOLIO_DATA = {
                 "/static/images/RoboticArm/20260820_014932.jpg",
             ],
         },
-        {"title": "AutoCAD Projects", "slug": "project-c"},
+        {
+            "title": "AutoCAD Projects",
+            "slug": "project-c",
+            "description": "A collection of technical drawings produced in AutoCAD for Engineering Graphics (ENGR 112) at Cerritos College, covering orthographic projection, section views, dimensioning/tolerancing, and multi-part assembly drawings with full parts lists.",
+            "specs": [
+                "AutoCAD 2026",
+                "Orthographic & Isometric Projection",
+                "Dimensioning & Tolerancing",
+                "Assembly & Parts-List Drawings",
+            ],
+            "how_it_works": "Each drawing follows ANSI drafting conventions: a fully dimensioned orthographic view set paired with an isometric for clarity, complete title blocks, and tolerance call-outs. The assembly drawings extend this to bolted hardware stacks with itemized parts lists and quantities, translating a 3D assembly into a fully specified 2D manufacturing drawing.",
+            "images": [
+                "/static/images/AutoCAD/AutoCAD-Drawing-1.png",
+                "/static/images/AutoCAD/AutoCAD-Drawing-2.png",
+                "/static/images/AutoCAD/AutoCAD-Drawing-3.png",
+                "/static/images/AutoCAD/AutoCAD-Drawing-4.png",
+            ],
+            "image_fit": "contain",
+        },
     ],
     "social": {
         "github": "https://github.com/abimferdous-pixel",
